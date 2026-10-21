@@ -262,9 +262,8 @@ export const HowItWorks = () => {
         <div className="mt-32 flex flex-col items-center">
           <CTAButton
             onClick={() =>
-              document
-                .getElementById("hero-lead-form")
-                ?.scrollIntoView({ behavior: "smooth" })
+              (window.location.href =
+                "https://checkout.aiinfluencerpublishing.com/")
             }
             className="max-w-xl"
           />

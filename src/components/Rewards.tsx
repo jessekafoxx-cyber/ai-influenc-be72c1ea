@@ -82,9 +82,8 @@ export const Rewards = () => {
           </p>
           <CTAButton
             onClick={() =>
-              document
-                .getElementById("hero-lead-form")
-                ?.scrollIntoView({ behavior: "smooth" })
+              (window.location.href =
+                "https://checkout.aiinfluencerpublishing.com/")
             }
             className="w-full sm:w-auto max-w-xl mx-auto"
           />

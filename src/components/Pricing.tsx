@@ -145,9 +145,8 @@ export const Pricing = () => {
 
           <CTAButton
             onClick={() =>
-              document
-                .getElementById("hero-lead-form")
-                ?.scrollIntoView({ behavior: "smooth" })
+              (window.location.href =
+                "https://checkout.aiinfluencerpublishing.com/")
             }
             className="w-full max-w-[500px] mb-6"
           />
