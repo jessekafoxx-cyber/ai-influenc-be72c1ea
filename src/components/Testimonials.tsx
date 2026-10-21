@@ -242,8 +242,9 @@ export const Testimonials = () => {
         <div className="mt-16 flex justify-center">
           <CTAButton
             onClick={() =>
-              (window.location.href =
-                "https://checkout.aiinfluencerpublishing.com/")
+              document
+                .getElementById("hero-lead-form")
+                ?.scrollIntoView({ behavior: "smooth" })
             }
             className="w-full sm:w-auto"
           />
