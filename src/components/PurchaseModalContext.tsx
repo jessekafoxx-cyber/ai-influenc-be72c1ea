@@ -33,7 +33,9 @@ export const PurchaseModalProvider = ({
 export const usePurchaseModal = () => {
   const ctx = useContext(PurchaseModalContext);
   if (!ctx) {
-    throw new Error("usePurchaseModal must be used within PurchaseModalProvider");
+    throw new Error(
+      "usePurchaseModal must be used within PurchaseModalProvider",
+    );
   }
   return ctx;
 };

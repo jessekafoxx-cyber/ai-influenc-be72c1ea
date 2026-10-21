@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Lock, Mail, KeyRound } from "lucide-react";
+import { trackFormSubmit } from "@/lib/formTracking";
 
 // Swap these for your real brand + inbox.
 const BRAND = { first: "AI INFLUENCER", accent: "PUBLISHING" };
@@ -14,6 +15,12 @@ export const SoldOutWaitlist = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!email) return;
+    trackFormSubmit({
+      formId: "ai-influencer-waitlist",
+      formName: "AI Influencer Waitlist",
+      email,
+    });
+    setSubmitted(true);
     window.location.href =
       "https://api.leadconnectorhq.com/widget/booking/h46ecYGujTsMzsydlHY7";
   };
