@@ -240,14 +240,7 @@ export const Testimonials = () => {
         </div>
 
         <div className="mt-16 flex justify-center">
-          <CTAButton
-            onClick={() =>
-              document
-                .getElementById("hero-lead-form")
-                ?.scrollIntoView({ behavior: "smooth" })
-            }
-            className="w-full sm:w-auto"
-          />
+          <CTAButton className="w-full sm:w-auto" />
         </div>
       </div>
     </section>

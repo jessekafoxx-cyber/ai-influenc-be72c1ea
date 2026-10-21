@@ -80,14 +80,7 @@ export const Rewards = () => {
             Every milestone is tracked automatically inside your portal. No
             catches - just results.
           </p>
-          <CTAButton
-            onClick={() =>
-              document
-                .getElementById("hero-lead-form")
-                ?.scrollIntoView({ behavior: "smooth" })
-            }
-            className="w-full sm:w-auto max-w-xl mx-auto"
-          />
+          <CTAButton className="w-full sm:w-auto max-w-xl mx-auto" />
         </div>
       </div>
     </section>

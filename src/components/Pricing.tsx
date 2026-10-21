@@ -143,14 +143,7 @@ export const Pricing = () => {
             </span>
           </div>
 
-          <CTAButton
-            onClick={() =>
-              document
-                .getElementById("hero-lead-form")
-                ?.scrollIntoView({ behavior: "smooth" })
-            }
-            className="w-full max-w-[500px] mb-6"
-          />
+          <CTAButton className="w-full max-w-[500px] mb-6" />
 
           <img
             src="https://assets.cdn.filesafe.space/Gcrmq8eBp7d3zxnQAOYh/media/6a7f5035f762745222a0f1a9.png"

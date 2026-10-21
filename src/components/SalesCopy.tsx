@@ -202,14 +202,7 @@ export const SalesCopy = () => {
 
             <div className="pt-8 flex justify-center sm:justify-start">
               <div className="flex flex-col items-center">
-                <CTAButton
-                  onClick={() =>
-                    document
-                      .getElementById("hero-lead-form")
-                      ?.scrollIntoView({ behavior: "smooth" })
-                  }
-                  className="w-full sm:w-auto"
-                />
+                <CTAButton className="w-full sm:w-auto" />
                 <img
                   src="https://assets.cdn.filesafe.space/Gcrmq8eBp7d3zxnQAOYh/media/6a7f5035f762745222a0f1a9.png"
                   alt="24 Hour Delivery Guarantee"

@@ -59,14 +59,7 @@ export const RefundRate = () => {
         </div>
 
         <div className="flex flex-col items-center">
-          <CTAButton
-            onClick={() =>
-              document
-                .getElementById("hero-lead-form")
-                ?.scrollIntoView({ behavior: "smooth" })
-            }
-            className="w-full sm:w-auto"
-          />
+          <CTAButton className="w-full sm:w-auto" />
         </div>
       </div>
     </section>

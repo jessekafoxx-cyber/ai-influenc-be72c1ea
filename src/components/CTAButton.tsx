@@ -1,5 +1,6 @@
 import React from "react";
 import { Button } from "./ui/button";
+import { usePurchaseModal } from "./PurchaseModalContext";
 
 interface CTAButtonProps {
   className?: string;
@@ -13,11 +14,17 @@ export const CTAButton: React.FC<CTAButtonProps> = ({
   size = "default",
 }) => {
   const isSm = size === "sm";
+  const { open } = usePurchaseModal();
+
+  const handleClick = () => {
+    open();
+    onClick?.();
+  };
 
   return (
     <Button
       type="submit"
-      onClick={onClick}
+      onClick={handleClick}
       className={`w-full md:w-auto h-auto ${isSm ? "py-2 px-4" : "py-3 md:py-4 px-6 md:px-8"} bg-gradient-to-r from-[#200A38] to-[#9E209E] hover:from-[#2d0e4e] hover:to-[#b525b5] text-white shadow-[0_0_25px_rgba(158,32,158,0.4)] transition-all hover:scale-[1.02] flex flex-col items-center justify-center rounded-xl border border-[#9E209E]/50 group relative ${className || ""}`}
     >
       <div

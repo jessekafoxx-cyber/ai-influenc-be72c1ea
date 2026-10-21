@@ -260,14 +260,7 @@ export const HowItWorks = () => {
 
         {/* CTA Section */}
         <div className="mt-32 flex flex-col items-center">
-          <CTAButton
-            onClick={() =>
-              document
-                .getElementById("hero-lead-form")
-                ?.scrollIntoView({ behavior: "smooth" })
-            }
-            className="max-w-xl"
-          />
+          <CTAButton className="max-w-xl" />
 
           <img
             src="https://assets.cdn.filesafe.space/Gcrmq8eBp7d3zxnQAOYh/media/6a7f5035f762745222a0f1a9.png"
